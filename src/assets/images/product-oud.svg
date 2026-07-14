@@ -1,0 +1,12 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1100" fill="#F8F6F2"/>
+  <circle cx="450" cy="462" r="352" fill="#E9E0D2"/>
+  <ellipse cx="450" cy="916" rx="260" ry="44" fill="#111111" opacity="0.12"/>
+  <rect x="348" y="150" width="204" height="94" rx="4" fill="#111111"/>
+  <rect x="315" y="106" width="270" height="72" rx="12" fill="#C8A96A"/>
+  <rect x="230" y="233" width="440" height="654" rx="56" fill="#2A201A" stroke="#C8A96A" stroke-width="5"/>
+  <path d="M266 262C325 230 411 223 478 234" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round"/>
+  <rect x="292" y="502" width="316" height="196" fill="#F8F6F2" stroke="#C8A96A" stroke-width="2"/>
+  <text x="450" y="577" text-anchor="middle" font-family="Didot, Georgia, serif" font-size="58" letter-spacing="10" fill="#111111">OUD</text>
+  <text x="450" y="630" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="7" fill="#C8A96A">RESERVE</text>
+</svg>

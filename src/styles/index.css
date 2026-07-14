@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --aurelia-bg: #ffffff;
+  --aurelia-text: #111111;
+  --aurelia-muted: #65615b;
+  --aurelia-border: rgba(17, 17, 17, 0.12);
+}
+
+.dark {
+  color-scheme: dark;
+  --aurelia-bg: #111111;
+  --aurelia-text: #ffffff;
+  --aurelia-muted: #bcb7ad;
+  --aurelia-border: rgba(255, 255, 255, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--aurelia-bg);
+  color: var(--aurelia-text);
+  font-family: Inter, "SF Pro Display", "Segoe UI", Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #c8a96a;
+  outline-offset: 4px;
+}
+
+::selection {
+  background: rgba(200, 169, 106, 0.32);
+}
+
+.font-display {
+  letter-spacing: 0;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.glass-panel {
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(22px);
+}
+
+.dark .glass-panel {
+  border-color: rgba(255, 255, 255, 0.16);
+  background: rgba(17, 17, 17, 0.3);
+}
+
+.aurelia-container {
+  width: min(100% - 32px, 1200px);
+  margin-inline: auto;
+}
+
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(200, 169, 106, 0.72), transparent);
+}
+
+.product-zoom {
+  overflow: hidden;
+}
+
+.product-zoom img {
+  transition: transform 500ms ease;
+}
+
+.product-zoom:hover img {
+  transform: scale(1.08);
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

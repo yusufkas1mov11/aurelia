@@ -1,0 +1,52 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Luxury perfume bottle on a black and cream editorial set</title>
+  <defs>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(850 420) rotate(90) scale(560 720)">
+      <stop stop-color="#F8F6F2" stop-opacity="0.52"/>
+      <stop offset="0.38" stop-color="#C8A96A" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="102" y1="58" x2="1472" y2="1007" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111111"/>
+      <stop offset="0.47" stop-color="#1D1A16"/>
+      <stop offset="1" stop-color="#F8F6F2"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="557" y1="223" x2="1050" y2="845" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.84"/>
+      <stop offset="0.28" stop-color="#F8F6F2" stop-opacity="0.28"/>
+      <stop offset="0.62" stop-color="#C8A96A" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#111111" stop-opacity="0.56"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="619" y1="532" x2="1000" y2="812" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F6F2" stop-opacity="0.86"/>
+      <stop offset="0.48" stop-color="#C8A96A" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#8E7040" stop-opacity="0.76"/>
+    </linearGradient>
+    <filter id="shadow" x="368" y="759" width="864" height="236" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <rect width="1600" height="1100" fill="url(#halo)"/>
+  <path d="M0 769C303 668 518 666 799 765C1049 853 1270 873 1600 748V1100H0V769Z" fill="#F8F6F2" opacity="0.92"/>
+  <g opacity="0.75">
+    <circle cx="181" cy="181" r="2" fill="#C8A96A"/>
+    <circle cx="298" cy="308" r="1.4" fill="#C8A96A"/>
+    <circle cx="1278" cy="186" r="1.7" fill="#C8A96A"/>
+    <circle cx="1368" cy="438" r="1.2" fill="#C8A96A"/>
+    <circle cx="461" cy="166" r="1.5" fill="#F8F6F2"/>
+    <circle cx="1136" cy="322" r="1.5" fill="#F8F6F2"/>
+    <circle cx="1440" cy="263" r="2.1" fill="#C8A96A"/>
+  </g>
+  <ellipse cx="800" cy="877" rx="330" ry="58" fill="#111111" opacity="0.22" filter="url(#shadow)"/>
+  <path d="M704 222H896V318H704V222Z" fill="#111111"/>
+  <path d="M677 186C677 167 692 152 711 152H889C908 152 923 167 923 186V230H677V186Z" fill="#C8A96A"/>
+  <path d="M665 316H935C988 316 1031 359 1031 412V788C1031 852 979 904 915 904H685C621 904 569 852 569 788V412C569 359 612 316 665 316Z" fill="url(#glass)" stroke="#F8F6F2" stroke-opacity="0.55" stroke-width="3"/>
+  <path d="M609 604H991V791C991 820 968 843 939 843H661C632 843 609 820 609 791V604Z" fill="url(#liquid)" opacity="0.78"/>
+  <rect x="649" y="470" width="302" height="184" rx="2" fill="#111111" fill-opacity="0.86" stroke="#C8A96A" stroke-width="1.4"/>
+  <text x="800" y="544" text-anchor="middle" font-family="Didot, Georgia, serif" font-size="44" letter-spacing="12" fill="#C8A96A">AURÉLIA</text>
+  <text x="800" y="592" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="5" fill="#F8F6F2">THE ART OF FRAGRANCE</text>
+  <path d="M628 358C665 329 733 331 757 333" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="6" stroke-linecap="round"/>
+  <path d="M612 431C644 389 699 369 741 363" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+  <path d="M929 351C964 380 982 430 982 499" stroke="#111111" stroke-opacity="0.24" stroke-width="5" stroke-linecap="round"/>
+</svg>

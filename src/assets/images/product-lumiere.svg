@@ -1,0 +1,13 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1100" fill="#FFFFFF"/>
+  <circle cx="450" cy="462" r="352" fill="#F8F6F2"/>
+  <ellipse cx="450" cy="916" rx="260" ry="44" fill="#111111" opacity="0.09"/>
+  <rect x="360" y="148" width="180" height="92" rx="4" fill="#C8A96A"/>
+  <rect x="320" y="103" width="260" height="70" rx="12" fill="#111111"/>
+  <rect x="240" y="232" width="420" height="654" rx="116" fill="#FFF9E8" stroke="#C8A96A" stroke-width="5"/>
+  <path d="M276 265C332 226 438 225 501 238" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M247 616H653V790C653 829 622 860 583 860H317C278 860 247 829 247 790V616Z" fill="#C8A96A" opacity="0.19"/>
+  <rect x="294" y="498" width="312" height="198" fill="#FFFFFF" stroke="#C8A96A" stroke-width="2"/>
+  <text x="450" y="572" text-anchor="middle" font-family="Didot, Georgia, serif" font-size="45" letter-spacing="5" fill="#111111">LUMIÈRE</text>
+  <text x="450" y="628" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="8" fill="#C8A96A">BLANC</text>
+</svg>
